@@ -14,6 +14,10 @@ I curated the writings and talks behind the 13 AI personas, designed prompts for
 2. Choose an advisor, or type `/all` followed by your question. For example, try `/all What should I test before committing to a new product idea?` Quorum selects up to five relevant advisors and gives each a separate reply.
 3. For a short reading, send `/thought`. Use `/thought_settings` to choose when and how often notes arrive, change their language, or turn them off.
 
+## Business model
+
+Quorum is free to use and costs very little to run. The funding model is pay what you want. Donations are optional, and users choose how much to contribute.
+
 ## Product and advisor styles
 
 Each advisor is an AI interpretation of documented ideas and writings. In a group conversation, each one receives its own conversation history and source passages.
